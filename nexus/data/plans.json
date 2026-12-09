@@ -1,0 +1,26 @@
+[
+  {
+    "name": {
+      "es": "Mensual",
+      "en": "Monthly"
+    },
+    "price": 8.99,
+    "period": "month",
+    "description": {
+      "es": "Acceso a todo el catálogo durante un mes.",
+      "en": "Access the full catalog for one month."
+    }
+  },
+  {
+    "name": {
+      "es": "Anual",
+      "en": "Annual"
+    },
+    "price": 79.99,
+    "period": "year",
+    "description": {
+      "es": "Acceso a todo el catálogo durante un año.",
+      "en": "Access the full catalog for one year."
+    }
+  }
+]

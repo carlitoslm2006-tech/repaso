@@ -1,0 +1,54 @@
+[
+  {
+    "title": "Signal Zero",
+    "genre": {
+      "es": "Ciencia ficción",
+      "en": "Science fiction"
+    },
+    "description": {
+      "es": "Sigue una señal desconocida en un planeta al borde del colapso.",
+      "en": "Follow an unknown signal on a planet on the brink of collapse."
+    },
+    "image": "signal.webp",
+    "featured": true
+  },
+  {
+    "title": "Ember Circuit",
+    "genre": {
+      "es": "Carreras",
+      "en": "Racing"
+    },
+    "description": {
+      "es": "Domina circuitos nocturnos en una ciudad iluminada por neones.",
+      "en": "Master night circuits in a neon-lit city."
+    },
+    "image": "ember.webp",
+    "featured": true
+  },
+  {
+    "title": "Hollow Summit",
+    "genre": {
+      "es": "Aventura",
+      "en": "Adventure"
+    },
+    "description": {
+      "es": "Escala montañas olvidadas y descubre lo que esconde la niebla.",
+      "en": "Climb forgotten mountains and uncover what the mist conceals."
+    },
+    "image": "summit.webp",
+    "featured": true
+  },
+  {
+    "title": "Deep Archive",
+    "genre": {
+      "es": "Exploración",
+      "en": "Exploration"
+    },
+    "description": {
+      "es": "Recupera los archivos de una estación submarina abandonada.",
+      "en": "Recover the records of an abandoned underwater station."
+    },
+    "image": "archive.webp",
+    "featured": false
+  }
+]
